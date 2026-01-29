@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAB 1</title>
+  </head>
+  <body>
+    <h1>Task 1</h1>
+    <ol>
+      <li>Chapter 1</li>
+      <ol type="A">
+        <li>Introduction</li>
+        <li>HTML</li>
+      </ol>
+      <li>Chatper 2</li>
+      <ol type="I">
+        <li>tags</li>
+        <li>lists</li>
+        <ul>
+          <li>This is the first item of the second</li>
+          <ol>
+            <li>And this the number item of the subitem</li>
+          </ol>
+          <li>This is the second item of the second</li>
+        </ul>
+      </ol>
+      <dl>
+        <dt>Title 1</dt>
+        <dd>Description for title 1</dd>
+        <dt>Title 2</dt>
+        <dd>Description for title 2</dd>
+        <dd>
+          Descirption 3
+          <ul type="circle">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+          </ul>
+        </dd>
+      </dl>
+      <li>Chapter 3</li>
+    </ol>
+
+    <h1>Registration form</h1>
+    <table border="1" width="50%" height="70% style="border-collapse: collapse;">
+        <form>
+            <tr align="center">
+                <td colspan="2" text="center">
+                    <h3>Information Table</h3>
+                </td>
+            </tr>
+            
+            <tr>
+            <td> Name:</td>
+            <td>
+                <input type="text" name="firstname" />
+                <p>Enter Your Name</p>
+            </td>
+            </tr>
+            <tr>
+            <td>Email:</td>
+            <td>
+                <input type="email" name="email" />
+                <p>Enter Your Email</p>
+            </td>
+            </tr>
+
+            <tr>
+            <td>Password:</td>
+            <td>
+                <input type="password" name="password" />
+                <p>Enter Your  Password to identify you</p>
+            </td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td>
+                    <input type="text" name="address" />
+                </td>
+            </tr>
+            <tr>
+                <td>country</td>
+                <td>
+                    <select name="country" id="">
+                    <option value= "PAK">Pakistan</option>
+                    <option value= "IND">India</option>
+                    <option value= "SL">SriLanka</option>
+                    <option value= "BAN">Bangladesh</option>
+                    <option value= "AFG">Afghanistan</option>
+                </select>
+                </td>
+                
+            </tr>
+            <tr>
+                <td>Hobbies</td>
+                <td>
+                    
+                    <input type="checkbox">Reading</input>
+                    <br>
+                    <input type="checkbox">Traveling</input>
+                    <br>
+                    <input type="checkbox">Swimming</input>
+                    <br>
+                    <input type="checkbox">Athletics</input>
+                    <br>
+                    <input type="checkbox">Gardennign</input>
+                    <br>
+
+                </td>
+            </tr>
+            <tr>
+                <td>Your website</td>
+                <td>
+                    <input type="text" placeholder="http//:">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Other Information</td>
+                <td>
+                    <textarea name="info" id=""></textarea>
+                    <p>Write any othe rinformation that is not present here</p>
+                </td>
+            </tr>
+
+            <tr  >
+                <td colspan="2" align="center">
+                    <h2>Show Detail</h2>
+                </td>
+            </tr>
+            
+
+            <tr>
+                <td>
+
+                </td>
+                <td>
+                    <input type="submit">
+                    <input type="reset">
+                </td>
+            </tr>
+            
+    </table>
+
+
+
+
+    <h1>Task 3</h1>
+    <p>HTML 5 COLOR ELEMENT</p>
+    <p>Select you Favorite Color:<input type="color" name="favcolor" /></p>
+    
+    <p>HTML 5 INPUT RESTRICTIONAS NUMBER</p>
+    <P>QUANTITY  (between 1 and 5):
+        <input type="number" min="1" max="5">
+        <input type="submit"placeholder="Send">
+    </P>
+
+
+    <p>HTML 5 DATA ENCRYPTION</p>
+    <FORM>
+        <label for="username">User Name:</label>
+        <input type="text" name="name" id="username">
+        <label for="encryption">ENCRYPTION</label>
+          
+    </FORM>
+
+
+
+    <p>HTML 5 DATE Pricker</p>
+    <label for="DATE">Birth day:</label>
+    <input type="date">
+
+
+    <p>HTML 5 Audio Element</p>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    
+    
+    
+    <p>Html 5 Canvas (Graphics and text)</p>
+    <canvas id="canvas" width="200" height="100" style="border: 1px solid black;">
+
+    </canvas>
+
+    <script>
+    var c=document.getElementById("canvas");
+    var ctx=c.getContext("2d");
+    ctx.font="30px Arial";
+    ctx.fillText("Hello World",10,50);
+  </script>
+  </body>
+  
+</html>
